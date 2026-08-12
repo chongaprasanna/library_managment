@@ -1,0 +1,33 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Reminder App</title>
+<style>
+body{font-family:Arial;background:#f2f4f7;display:flex;justify-content:center;align-items:center;height:100vh}
+.box{background:#fff;padding:25px;width:360px;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,0.1)}
+input,button,textarea{width:100%;padding:10px;margin:6px 0}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>📧 Send Reminder</h2>
+
+<form action="/add" method="post">
+<input name="name" placeholder="Person Name" required>
+<input type="email" name="email" placeholder="Email" required>
+<button>Add Person</button>
+</form>
+
+<form action="/send" method="post">
+<input name="rname" placeholder="Reminder Title" required>
+<textarea name="rmsg" placeholder="Reminder Message" required></textarea>
+<input type="email" name="remail" placeholder="Send To Email" required>
+<button>Send Reminder</button>
+</form>
+
+</div>
+</body>
+</html>
