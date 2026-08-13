@@ -1,0 +1,5 @@
+.env 
+library.db 
+*.zip 
+__pycache__/ 
+*.pyc
